@@ -1,0 +1,12 @@
+C:\Users\ADMIN\source\repos\ChatOnlineServer\bin\Debug\ChatOnlineServer.exe.config
+C:\Users\ADMIN\source\repos\ChatOnlineServer\bin\Debug\ChatOnlineServer.exe
+C:\Users\ADMIN\source\repos\ChatOnlineServer\bin\Debug\ChatOnlineServer.pdb
+C:\Users\ADMIN\source\repos\ChatOnlineServer\bin\Debug\ChatOnlineServer.xml
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.vbproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.Resources.resources
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.vbproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.vbproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.exe
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.xml
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.pdb
+C:\Users\ADMIN\source\repos\ChatOnlineServer\obj\Debug\ChatOnlineServer.frmServer.resources
